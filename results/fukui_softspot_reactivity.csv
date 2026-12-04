@@ -1,0 +1,7 @@
+ID,HOMO_LUMO_Gap_eV,Linker_Carbonyl_f0,Amine_N_f_minus,Max_HeavyAtom_f0
+Olorofim_Parent,1.3902,0.3907,0.0424,0.2055
+C1_MonoAmide,2.1912,0.0016,0.1874,0.187
+D5_Hybrid_Azet_CF2,2.1548,0.0145,0.042,0.187
+D4_Hybrid_CF2_DiFPip,2.1651,0.016,0.0271,0.1871
+A2_33DiF_Pip,1.3795,0.3787,0.0915,0.1984
+C5_Pyridine_Central,1.4085,0.4087,0.0128,0.2178
